@@ -1,0 +1,28 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,No.,Designator,Footprint,Value,Manufacturer,Supplier Part,Supplier,Add into BOM
+BQ25185DLHR,Part,1,1.6829,8.4145,https://www.ti.com.cn/cn/lit/ds/symlink/bq25185.pdf?ts=1739415017761&ref_url=https%253A%252F%252Fwww.ti.com.cn%252Fproduct%252Fcn%252FBQ25185%253FkeyMatch%253Dbq25185%2526tisearch%253Duniversal_search,BQ25185DLHR,Grant,,2,BQ,WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A,,TI(德州仪器),C19725033,LCSC,yes
+1uF,Part,2,0.0087,0.0435,https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html,CL10A105KB8NNNC,Grant,,3,"C1,C3",C0603,1uF,SAMSUNG(三星),C15849,LCSC,yes
+10uF,Part,2,0.0131,0.0655,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,CL10A106KP8NNNC,Grant,,4,"C2,CoutLM",C0603,10uF,SAMSUNG(三星),C19702,LCSC,yes
+4.7uF,Part,1,0.0114,0.057,https://item.szlcsc.com/datasheet/CL10A475KO8NNNC/20375.html,CL10A475KO8NNNC,Grant,,5,C4,C0603,4.7uF,SAMSUNG(三星),C19666,LCSC,yes
+100uF,Part,1,0.0875,0.4375,https://item.szlcsc.com/datasheet/CL31A107MQHNNNE/15681.html,CL31A107MQHNNNE,Grant,,6,C5,C1206,100uF,SAMSUNG(三星),C15008,LCSC,yes
+100nF,Part,1,0.0024,0.012,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,CL05B104KO5NNNC,Grant,,7,C6,C0402,100nF,SAMSUNG(三星),C1525,LCSC,yes
+cancel,Part,1,0.0241,0.1205,https://item.szlcsc.com/datasheet/SH-6X6X4.5H-TP/44415299.html,SH-6X6X4.5H-TP,Grant,,8,cancel,SW-SMD_SH-6X6X4.5H-TP,,SHOU HAN(首韩),C42416252,LCSC,yes
+dash,Part,1,0.0241,0.1205,https://item.szlcsc.com/datasheet/SH-6X6X4.5H-TP/44415299.html,SH-6X6X4.5H-TP,Grant,,9,dash,SW-SMD_SH-6X6X4.5H-TP,,SHOU HAN(首韩),C42416252,LCSC,yes
+dot,Part,1,0.0241,0.1205,https://item.szlcsc.com/datasheet/SH-6X6X4.5H-TP/44415299.html,SH-6X6X4.5H-TP,Grant,,10,dot,SW-SMD_SH-6X6X4.5H-TP,,SHOU HAN(首韩),C42416252,LCSC,yes
+LM3671MFX-3.3/NOPB,Part,1,0.982,4.91,https://www.ti.com/cn/lit/ds/symlink/lm3671.pdf,LM3671MFX-3.3/NOPB,Grant,,11,LM,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL,,TI(德州仪器),C477918,LCSC,yes
+ok,Part,1,0.0241,0.1205,https://item.szlcsc.com/datasheet/SH-6X6X4.5H-TP/44415299.html,SH-6X6X4.5H-TP,Grant,,12,ok,SW-SMD_SH-6X6X4.5H-TP,,SHOU HAN(首韩),C42416252,LCSC,yes
+10kΩ,Part,1,0.0009,0.0045,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,0402WGF1002TCE,Grant,,13,R1,R0402,10kΩ,UNI-ROYAL(厚声),C25744,LCSC,yes
+18kΩ,Part,1,0.0016,0.008,https://item.szlcsc.com/datasheet/0603WAF1802T5E/26553.html,0603WAF1802T5E,Grant,,14,R2,R0603,18kΩ,UNI-ROYAL(厚声),C25810,LCSC,yes
+560Ω,Part,1,0.0032,0.016,https://item.szlcsc.com/datasheet/0603WAF5600T5E/23931.html,0603WAF5600T5E,Grant,,15,R3,R0603,560Ω,UNI-ROYAL(厚声),C23204,LCSC,yes
+2.2uH,Part,1,0.0692,0.346,https://item.szlcsc.com/datasheet/SNR.5030.TYD2R2NT00/3496763.html,SNR.5030.TYD2R2NT00,Grant,,16,U4,IND-SMD_L5.0-W5.0_SNR,2.2uH,SOREDE(索瑞达),C3007717,LCSC,yes
+batteries 3pcs,Part,1,17.58,17.58,https://he.aliexpress.com/item/1005006643253377.html?spm=a2g0o.cart.0.0.777b38dascbY5f&mp=1&pdp_npi=6%40dis%21ILS%21ILS+76.24%21ILS+60.99%21%21ILS+60.99%21%21%21%402140f2bd17982935808108357e101b%2112000037906568579%21ct%21IL%216153590012%21%211%210%21&gatewayAdapt=glo2isr,,Grant,,,,,,,,,
+1096P,Part,1,0.66,1.98,https://he.aliexpress.com/item/1005008583905704.html?spm=a2g0o.productlist.main.4.6610712cCJAGAz&algo_pvid=37b4fe0b-52f4-472c-a381-cdd31f5f66bc&algo_exp_id=37b4fe0b-52f4-472c-a381-cdd31f5f66bc-3&pdp_ext_f=%7B%22order%22%3A%22125%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%210.80%210.66%21%21%215.33%214.37%21%402141137e17982938519814802e0e3b%2112000045832304398%21sea%21IL%216153590012%21X%211%210%21n_tag%3A-29919%3Bd%3A395eda2%3Bm03_new_user%3A-29895&curPageLogUid=yhAmmOO6zm2Q&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008583905704%7C_p_origin_prod%3A&tblci=GiDDKmmMyF8nVqnS3jRON26f43gdyvoVnTZZ5Ebry2A0AiDA9m4ontiR8_3YupC3ATCaqEE,1096P,Paying myself,,1,BAT1,"",,"","",aliepress,no
+NRF24L01+PA+LNA,Part,3,2.45,4.90,https://he.aliexpress.com/item/1005008646429527.html?spm=a2g0o.order_list.order_list_main.5.27d01802las8pf&tblci=GiDDKmmMyF8nVqnS3jRON26f43gdyvoVnTZZ5Ebry2A0AiDA9m4ontiR8_3YupC3ATCaqEE&gatewayAdapt=glo2isr,,Already own,,,,,,,,AliExpress,
+NRF24L01,Part,2,1.31,2.62,https://www.aliexpress.com/item/1005005682218502.html?spm=a2g0o.order_list.order_list_main.60.54ff1802oVc7VY,,Already own,,,,,,,,AliExpress,
+OLED SSD1306 Blue 2pcs,Part,1,3.78,3.78,https://he.aliexpress.com/item/1005006141235306.html?spm=a2g0o.order_list.order_list_main.25.54ff1802oVc7VY&gatewayAdapt=glo2isr,,Already own,,,,,,,,AliExpress,
+OLED SSD1306 Yellow Blue 1pc,Part,1,2.28,2.28,https://he.aliexpress.com/item/1005006141235306.html?spm=a2g0o.order_list.order_list_main.25.54ff1802oVc7VY&gatewayAdapt=glo2isr,,Already own,,,,,,,,AliExpress,
+ESP32-C3 Super Mini,Part,3,1.89,5.67,https://he.aliexpress.com/item/1005007546241204.html?spm=a2g0o.order_list.order_list_main.50.54ff1802oVc7VY&gatewayAdapt=glo2isr,,Already own,,,,,,,,AliExpress,
+MCCD_GERBER_Y4 PCB,PCB,5,0.40,2.00,https://jlcpcb.com/,,Grant,,,,,,,,,
+AliExpress shipping,Shipping,1,3.15,3.15,,,Grant,,,,,,,,,
+JLCPCB shipping,Shipping,1,25.93,25.93,,,Grant,,,,,,,,,
+Total,,,,84.6865,,,,,,,,,,,,
+Grant total,,,,63.4565,,,,,,,,,,,,
