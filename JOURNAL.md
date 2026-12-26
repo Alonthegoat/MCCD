@@ -3,7 +3,7 @@ title: "MCCD"
 github: "https://github.com/Alonthegoat/MCCD.git"
 description: "MCCD-morse code communication device. an esp32c3 supemini controls the tiny device which consists of 4 buttons (dot, dash, enter/ok, cancel), an oled screen, a battery and an nrf24l01(for the communications)."
 created_at: "2026-12-04"
-total_time: "26h 30m"
+total_time: "31h"
 ---
 
 # December 5, 2026: built the prototype
@@ -92,3 +92,26 @@ I put the battery on the bottom so I won't need to make the pcb bigger.
 ![](https://fabricate.hackclub-assets.com/58fd972fddcc5975063ce90e32186d80cd01d280a452246218eb9c068d488550/image-png/Screenshot%202026-12-25%20165235.png)
 
 **Total time spent: 4h**
+
+# December 26, 2026: finished the pcb!
+<!-- fabricate:entry 7920 -->
+
+I added the missing connections, a copper pour, changed the way the part of radio in the schematic looks, changed components from extended versions to basic versions and moved the whole battery charging and voltage regulation unit so the screen will be in a better position.
+
+I wanted there to be a way to write with both fingers so I changed part of the layout. I changed the order of the buttons, flipped the screen and moved the battery charging unit and coltage regulation unit to the other side.
+
+Also I relized that becasue I am ordering the pcb from JLCPCB I should probably pay attention to wether the components are basic or extended type because each extended component adds 3.07 dollars to the order and I noticed that almost all of the components in the schematic were extended so I switched them to basic ones so I won't just burn money. I switched almost all of them except for the inductor(U4), the voltage regulator(LM) and charger(BQ). Of course there was no need to switch the headers as they are only placeholders for now and won't be included in the BOM as I will solder onto the created pads the corrosponding components(screen, radio and esp32).
+
+I am planning on using JLCPCB assembly for the smaller components like resistors and capacitors, and soldering the big ones myself(radio, screen esp32 and battery holder).
+Now all I need to do is order the battery(vapcell 1600mah) and kingstone 1096P holder from aliexpress, and order the pcb from JLCPCB and hopefully everything will go as planned and the device will work!
+
+![](https://fabricate.hackclub-assets.com/4619e002cd96ca9e7db6b98b9fc0fca09816b417ff322ad3f9fa0df073bf7b41/image-png/Screenshot%202026-12-26%20153811.png)
+![](https://fabricate.hackclub-assets.com/32b63cdd9515adeff4b4e793d9e9f66d8c622988af4e5833794f67d0b5bfd017/image-png/Screenshot%202026-12-26%20153836.png)
+![](https://fabricate.hackclub-assets.com/747e59d2dce3564379588919645a8e96dbbfedf6312fff6b44cdb7d60c5a61fa/image-png/Screenshot%202026-12-26%20153848.png)
+![](https://fabricate.hackclub-assets.com/730f1185dc458df5e1688b6e1527a4117e0899269d86cacbf742b8a010d50885/image-png/Screenshot%202026-12-26%20153903.png)
+![](https://fabricate.hackclub-assets.com/3b7160a8b376d0eb6aebc0ba959c7868a4cc038b1f08e7858673463272506b44/image-png/Screenshot%202026-12-26%20153919.png)
+![](https://fabricate.hackclub-assets.com/887b802ca53713863cde72ccd4a49895a5980df50df5dab55d63840bbc9eb50e/image-png/Screenshot%202026-12-26%20153927.png)
+![](https://fabricate.hackclub-assets.com/908c21a0a2d1b6d5a5654bce7802331d23b6e5121bba803c9497ebed97d9cad1/image-png/Screenshot%202026-12-26%20153953.png)
+![](https://fabricate.hackclub-assets.com/e07ee7fa40a8aea7b862b862da18937c50a0accf5ef850aa8dc36203bd635d6d/image-png/Screenshot%202026-12-26%20154006.png)
+
+**Total time spent: 4h 30m**
