@@ -3,7 +3,7 @@ title: "MCCD"
 github: "https://github.com/Alonthegoat/MCCD.git"
 description: "MCCD-morse code communication device. an esp32c3 supemini controls the tiny device which consists of 4 buttons (dot, dash, enter/ok, cancel), an oled screen, a battery and an nrf24l01(for the communications)."
 created_at: "2026-12-04"
-total_time: "28h 48m"
+total_time: "29h 18m"
 ---
 
 # December 5, 2026: built the prototype
@@ -196,3 +196,14 @@ And I also fixed the unmatching pins in the firmware and schematic, I change the
 ![](https://fabricate.hackclub-assets.com/43b68cb31e367fd70e14d40b556a704465152d2879fbf9478fd0dc7ae8a81055/image-png/Screenshot%202026-12-30%20234431.png)
 
 **Total time spent: 2h**
+
+# December 31, 2026: added missing JLCPCB assembly fees to BOM
+<!-- fabricate:entry 8601 -->
+
+I added the missing stencil, nitrogen reflow soldering, SMT assembly and jlcpcb assembly set up fees. 
+
+Also I wanted to mention that for most of my github commits, the github copilot automaticly filled the space for the commit and I thought it was normal but onlt now I understand that it might count as AI usage so it is probably important to mention it.
+
+![](https://fabricate.hackclub-assets.com/0c6608ad3587d8856ad59c704b171c0cad09c08f7b71ecd0460313b4fc814b53/image-png/Screenshot%202026-12-31%20004326.png)
+
+**Total time spent: 30m**
