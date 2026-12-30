@@ -5,12 +5,12 @@ I built this project because our schools banned phones and I wanted a way to com
 
  
  
-![onboard antenna image](image.png)
-![bent external antenna image](image-1.png)
-![straight external antenna image](image-2.png)
+![onboard antenna image](/picsForREADME/image.png)
+![bent external antenna image](/picsForREADME/image-1.png)
+![straight external antenna image](/picsForREADME/image-2.png)
 
-![schematic](image-3.png)
-![pcb design](image-4.png)
-![pcb design with copper pour](image-5.png)
+![schematic](/picsForREADME/image-3.png)
+![pcb design](/picsForREADME/image-4.png)
+![pcb design with copper pour](/picsForREADME/image-5.png)
 
 
