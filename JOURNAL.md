@@ -3,7 +3,7 @@ title: "MCCD"
 github: "https://github.com/Alonthegoat/MCCD.git"
 description: "MCCD-morse code communication device. an esp32c3 supemini controls the tiny device which consists of 4 buttons (dot, dash, enter/ok, cancel), an oled screen, a battery and an nrf24l01(for the communications)."
 created_at: "2026-12-04"
-total_time: "30h"
+total_time: "28h 48m"
 ---
 
 # December 5, 2026: built the prototype
@@ -46,7 +46,7 @@ I uploaded the code to the github reposetry.
 ![](https://fabricate.hackclub-assets.com/d7acdf808204b110958fe78c4e2cb24e9eb207b7dfd981fa84cada990b4a5ffc/image-jpeg/20261208_191900.jpg)
 ![](https://fabricate.hackclub-assets.com/be5a015dc782e21ab39763b912fae642756e446c1588f71237ad69ab633b06c3/video-mp4/Adobe%20Express%20-%20Adobe%20Express%20-%20Adobe%20Express%20-%20113016%20%281%29.mp4)
 
-**Total time spent: 5h**
+**Total time spent: 4h 48m**
 
 # December 11, 2026: made the schematic
 <!-- fabricate:entry 5891 -->
@@ -140,7 +140,7 @@ I am very happy that this project is done and I genuinely think I can learn a lo
 ![](https://fabricate.hackclub-assets.com/b6cc257d3663fdc6a07dea359d33d441dd189f12bf2341b5b5a863810a9ddb82/image-png/Screenshot%202026-12-27%20153943.png)
 ![](https://fabricate.hackclub-assets.com/b40cf127994b3ff6d580c131202a37920001201aa9786f2915870fec4bb85518/image-png/Screenshot%202026-12-27%20153940.png)
 
-**Total time spent: 5h**
+**Total time spent: 4h**
 
 # December 30, 2026: made the 3d model and ran a sanity check with Tomer
 <!-- fabricate:entry 8573 -->
@@ -174,7 +174,7 @@ I made 3 models, one for the pcb with the nrf24l01 with the onboard antenna(it s
 
 **Total time spent: 3h**
 
-# December 30, 2026 (entry 2): created the README, got rid of uneeded feature
+# December 30, 2026 (entry 2): created the README, fixed part of the code
 <!-- fabricate:entry 8593 -->
 
 I created the readme, uploaded to it the images of the 3d model, schematic, pcb design(with and without copper pour) and BOM.
@@ -184,6 +184,8 @@ Honestly this took way more time then it should have. Because this is my first r
 Then I looked up a csv to table convertor after looking at other people's projects in the fabricate-ships channel and converted the csv to a table, then copied it to the readme.md and as I was looking at it I excpected it to be like the other tables I saw but it was written in a very wierd way, turns out, while editing a .md file, the table only shows up once you finish editing it and commit the changes. So that took like 20 uneeded minutes to figure that out.
 
 Also after asking a few friends, I came to the conclusion that although the last message feature sounds nice on paper it is pretty useless as the messages are meant to be pretty short and it will just be extra work for little outcome. So maybe in the future if that feature will be needed I will add it but for now it is not needed.
+
+And I also fixed the unmatching pins in the firmware and schematic, I change the pins in the schematic without changing them in the software so I matched them now.
 
 ![](https://fabricate.hackclub-assets.com/5355a55a3e0b6646499703eba2007122eaae14746fa17736080c2ab783e1699e/image-png/Screenshot%202026-12-30%20234458.png)
 ![](https://fabricate.hackclub-assets.com/3caf7dda3e80f3926e1c877bd2bfea82210d82a7dbc97b824fa987a7f2d9d242/image-png/Screenshot%202026-12-30%20234453.png)
