@@ -11,15 +11,15 @@
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 
 //SPI::
-#define MY_SCK 4
-#define MY_MISO 0
+#define MY_SCK 0
+#define MY_MISO 7
 #define MY_MOSI 1
-#define MY_CSN 3
+#define MY_CSN 4
 #define MY_CE 5
 
 //WIRE::
-#define MY_SDA 20
-#define MY_SCL 21
+#define MY_SDA 3
+#define MY_SCL 2
 
 const char tree[] =
   "??"
@@ -44,8 +44,8 @@ const byte address[6] = "00001";
 #define LED_PIN 8
 
 int dotPin = 10;
-int dashPin = 2;
-int okPin = 7;
+int dashPin = 21;
+int okPin = 20;
 int cancelPin = 6;
 
 boolean dotState;
